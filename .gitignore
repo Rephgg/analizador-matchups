@@ -1,0 +1,37 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Base de datos SQLite (OPCIONAL - si no quieres subir datos de prueba)
+data/*.db
+data/*.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración IDE/Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Archivos específicos del proyecto
+partidas.db  # Si la BD está en la raíz
